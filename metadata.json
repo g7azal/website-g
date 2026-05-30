@@ -1,0 +1,6 @@
+{
+  "name": "Ghazal Works Studio",
+  "description": "A premium strategic branding studio website and administration content management system for startups and personal brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

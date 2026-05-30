@@ -1,0 +1,261 @@
+{
+  "admin": {
+    "email": "mo7amedg7azal@gmail.com",
+    "passwordHash": "7e58fcfd78465201f621439dd943a45d89ffab62c3814f63a86f1513230f8bed"
+  },
+  "seo": {
+    "home": {
+      "metaTitle": "Ghazal Works Studio | Strategic Branding Systems",
+      "metaDescription": "Visual identity systems and brand architecture designed with strategic precision for startups and visionary CEOs.",
+      "openGraphImage": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "keywords": "branding, identity system, startup design, logo architecture, swiss design, strategy, swiss precision"
+    },
+    "portfolio": {
+      "metaTitle": "Studio Portfolio | Selected Works by Ghazal Works",
+      "metaDescription": "Explore our archive of selected strategic branding, website design, and personal identity projects.",
+      "openGraphImage": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80",
+      "keywords": "design portfolio, brand design cases, corporate systems, startup websites, minimal identity"
+    }
+  },
+  "content": {
+    "hero": {
+      "headline": "Building Brands That Lead Markets.",
+      "subheadline": "Strategic branding systems designed to help startups and personal brands communicate with clarity, confidence, and authority."
+    },
+    "about": {
+      "title": "About Ghazal Works Studio",
+      "description": "Ghazal Works Studio is a strategic branding studio helping ambitious businesses create structured visual identities that stand out and scale.\n\nWe combine strategy, positioning, design thinking, and visual execution to create brands that communicate value and build trust. Every brand we build is grounded in severe minimalist discipline, structured architecture, and deep market analysis.",
+      "founderName": "Mohamed Ghazal",
+      "mission": "To craft comprehensive, structured visual operating systems that empower industry leaders and high-growth startups to express their true competitive value with precision, clarity, and authority.",
+      "philosophy": "We reject decoration. Design is a structural system. To create a premium brand, you do not add decorative fluff—you uncover the strategic essence and display it with unyielding typographic clarity and Swiss Swiss-inspired structural order.",
+      "values": [
+        "Rigorous Strategy First",
+        "Modern Swiss Typographic Precision",
+        "Structural Scale and Simplicity",
+        "Extreme Executive Presence"
+      ]
+    },
+    "footer": {
+      "logoText": "GHAZAL WORKS",
+      "description": "A strategic branding and visual operating systems studio for emerging startups and design-conscious leaders.",
+      "email": "mo7amedg7azal@gmail.com",
+      "socialLinks": {
+        "instagram": "https://instagram.com/ghazalworks",
+        "linkedin": "https://linkedin.com/in/mohamedghazal",
+        "behance": "https://behance.net/mohamedghazal"
+      },
+      "copyright": "© 2026 Ghazal Works Studio. All rights reserved."
+    }
+  },
+  "services": [
+    {
+      "id": "s1",
+      "title": "Brand Identity Design",
+      "description": "Comprehensive visual systems designed to represent your positioning across physical and digital surfaces.",
+      "bullets": [
+        "Logo Architecture System",
+        "Typographic & Color Rules",
+        "Brand Style Guide Book",
+        "Stationery & Collateral Templates"
+      ],
+      "icon": "Layers",
+      "order": 1
+    },
+    {
+      "id": "s2",
+      "title": "Brand Strategy & Research",
+      "description": "Rigorous diagnostic research and positioning workshops to claim an uncontested category leadership space.",
+      "bullets": [
+        "Competitor & Market Landscape Audit",
+        "Value Proposition Positioning",
+        "Brand Voice & Verbal Tone Guidelines",
+        "Architecture Structuring"
+      ],
+      "icon": "Target",
+      "order": 2
+    },
+    {
+      "id": "s3",
+      "title": "Social Media Systems",
+      "description": "Grid-perfect layout templates and visual systems designed for high-end digital publishing on all channels.",
+      "bullets": [
+        "Aesthetic Layout Frameworks",
+        "Stretched Typographic Systems",
+        "Interactive Story Blueprints",
+        "Motion Directives"
+      ],
+      "icon": "Hexagon",
+      "order": 3
+    },
+    {
+      "id": "s4",
+      "title": "Personal Branding Identity",
+      "description": "C-Suite, founder, and executive style consulting and identity frameworks that project intellectual authority.",
+      "bullets": [
+        "Founder Presence Audit",
+        "Executive Stationary & Assets",
+        "Structured Newsletter Styling",
+        "Aesthetic Profile Architecture"
+      ],
+      "icon": "User",
+      "order": 4
+    },
+    {
+      "id": "s5",
+      "title": "High-End Website Design",
+      "description": "Immersive, lightning-fast digital portfolios and strategic landing pages built with extreme editorial care.",
+      "bullets": [
+        "Figma Design Systems",
+        "Interactive Storyboard Mockups",
+        "Responsive Typography Scaling",
+        "Visual Rhythm Layouts"
+      ],
+      "icon": "AppWindow",
+      "order": 5
+    }
+  ],
+  "processSteps": [
+    {
+      "id": "p1",
+      "stepNumber": "01",
+      "title": "Research & Audit",
+      "description": "Analyzing target demographics, competitor flaws, and market opportunities to define clear operational boundaries.",
+      "order": 1
+    },
+    {
+      "id": "p2",
+      "stepNumber": "02",
+      "title": "Strategy Formulation",
+      "description": "Mapping out core pillars of the brand mission, defining key visual metrics, and framing your unique strategic hook.",
+      "order": 2
+    },
+    {
+      "id": "p3",
+      "stepNumber": "03",
+      "title": "Core Positioning",
+      "description": "Crafting the verbal and physical foundation on which the visual operating system resides.",
+      "order": 3
+    },
+    {
+      "id": "p4",
+      "stepNumber": "04",
+      "title": "Concept Development",
+      "description": "Exploring raw visual routes, typography pairings, and abstract geometric systems under Swiss Design principles.",
+      "order": 4
+    },
+    {
+      "id": "p5",
+      "stepNumber": "05",
+      "title": "Visual Operating System",
+      "description": "Flesh-out of selected creative path into fully engineered templates, guidelines, color specifications, and hierarchy rules.",
+      "order": 5
+    },
+    {
+      "id": "p6",
+      "stepNumber": "06",
+      "title": "Execution & Handoff",
+      "description": "Publishing dynamic assets, guidelines, and offering advisory support for onboarding and long-term brand execution.",
+      "order": 6
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj1",
+      "title": "Aether Capital",
+      "clientName": "Aether Ventures LLC",
+      "category": "Branding",
+      "description": "Complete visual identity and bespoke presentation layout system designed for an early-stage deep tech venture firm managing over $150M. Inspired by pure Swiss Typography, we established an ultra-high contrast grid system using an obsidian black and titanium white primary color palette paired with deep electric blue secondary elements.",
+      "coverImage": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "deliverables": [
+        "Visual Identity System",
+        "Brand Book Design",
+        "Pitch Deck Template",
+        "Corporate Website Layout"
+      ],
+      "projectDate": "March 2026",
+      "behanceLink": "https://behance.net/gallery/aether",
+      "externalLinks": [
+        "https://aether.capital"
+      ],
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": "proj2",
+      "title": "Chronos AI",
+      "clientName": "Chronos Labs Inc.",
+      "category": "Websites",
+      "description": "High-end product landing page and interactive vector graphical system representing Chronos AI's foundational time-series intelligence models. We created custom procedural grid illustrations and a hyper-minimal responsive web presence celebrating negative space, keeping the layout perfectly crisp at ultra-wide and mobile scales.",
+      "coverImage": "https://images.unsplash.com/photo-1541462608141-2ff030de4a24?auto=format&fit=crop&w=1200&q=80",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "deliverables": [
+        "Interactive Product Website",
+        "Procedural SVG Assets",
+        "Typography Styling",
+        "Design Token Library"
+      ],
+      "projectDate": "May 2026",
+      "behanceLink": "https://behance.net/gallery/chronos",
+      "externalLinks": [
+        "https://chronostempus.ai"
+      ],
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "proj3",
+      "title": "Nora Al-Mansoori",
+      "clientName": "Nora Executive Advisory",
+      "category": "Personal Brands",
+      "description": "A complete personal identity conceptual blueprint and thought-leadership layout design for Nora Al-Mansoori, a prominent corporate restructuring partner based in Dubai. We engineered professional guidelines, business cards in premium letterpress paper, and strategic newsletter designs emphasizing executive stature and visual authority.",
+      "coverImage": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80",
+      "galleryImages": [],
+      "deliverables": [
+        "Personal Branding Book",
+        "Advisory Identity Guidelines",
+        "Premium Letterpress Cards",
+        "Structured Content Templates"
+      ],
+      "projectDate": "April 2026",
+      "behanceLink": "https://behance.net/gallery/nora-mansoori",
+      "externalLinks": [],
+      "featured": false,
+      "order": 3
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Tariq Al-Sabah",
+      "position": "Managing Partner",
+      "company": "Aether Capital",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&h=300&q=80",
+      "review": "Ghazal Works operates unlike other agencies. They did not show us colors or fluffy slogans; they built a rigid, hyper-functional visual system that fits our strategy like a hand in a glove. Our founders and co-investors immediately took note of our elevated presentation standards."
+    },
+    {
+      "id": "t2",
+      "name": "Sarah Chen",
+      "position": "VP of Product",
+      "company": "Chronos Labs Inc.",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&h=300&q=80",
+      "review": "Mohamed Ghazal and his team delivered our landing page with absolute perfection. From precise editorial alignments to gorgeous modern typography, the website looks and acts like an award-winning editorial canvas. An absolute blueprint of high-end Swiss engineering."
+    }
+  ],
+  "messages": [],
+  "analytics": {
+    "visitors": 343,
+    "portfolioViews": 1205,
+    "contactSubmissions": 4,
+    "popularProjects": {
+      "proj1": 154,
+      "proj2": 95,
+      "proj3": 44
+    }
+  }
+}
